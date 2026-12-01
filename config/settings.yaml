@@ -1,0 +1,17 @@
+app:
+  name: APEX AI Trading System
+  environment: development
+  log_level: INFO
+trading:
+  trading_mode: paper
+  live_trading_enabled: false
+  require_manual_strategy_approval: true
+  max_positions: 1
+  max_daily_loss_pct: 1.0
+  max_drawdown_pct: 5.0
+  allowed_symbols: [XAUUSD, EURUSD, GBPUSD, US100]
+research:
+  allow_strategy_proposals: true
+  auto_promote_strategies: false
+  require_out_of_sample_validation: true
+  minimum_backtest_trades: 100
